@@ -16,3 +16,9 @@
 * **Delivery mode**: Create a tag named <u>**BORGA-P1**</u> in the group repository.
 
 ---
+## [Assignment 3](IPW_IP-2122-1-A3)
+
+* **Due date**: 10/01/2022 - 23h59m
+* **Delivery mode**: Create a tag named <u>**BORGA-P2**</u> in the group repository.
+
+---
